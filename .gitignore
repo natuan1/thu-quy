@@ -1,0 +1,5 @@
+# Local-only research / strategy notes
+deep-research-report.md
+
+.DS_Store
+.claude/settings.local.json
